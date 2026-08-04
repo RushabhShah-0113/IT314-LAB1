@@ -4,7 +4,7 @@ using namespace std;
 class Solution {
 public:
     vector<int> searchRange(vector<int>& nums, int target) {
-        int first = findFirst(nums, target); 
+        int first = findFirst(nums, target); // fix 1
         int last = findLast(nums, target); 
 
         return {first, last};
@@ -15,7 +15,7 @@ private:
         int low = 0, high = nums.size() - 1;
         int ans = -1;
 
-        while (low < high) { 
+        while (low <=high) { //fix2
             int mid = low + (high - low) / 2;
 
             if (nums[mid] == target) {
