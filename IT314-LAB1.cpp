@@ -42,7 +42,7 @@ private:
 
             if (nums[mid] == target) {
                 ans = mid;
-                low = mid + 1; 
+                low = mid + 1;  //fix3
             }
             else if (nums[mid] < target) {
                 low = mid + 1;
